@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cocktail Drink Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍹 Cocktail Explorer</h1>
+        <p>Find Your Favorite Drinks</p>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your favorite drink..."
+        >
+
+        <button id="searchBtn">Search</button>
+
+    </section>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- Drink Cards -->
+        <section class="drink-section">
+
+            <h2>Available Drinks</h2>
+
+            <div id="drinkContainer" class="drink-container">
+                <p>Loading drinks...</p>
+            </div>
+
+        </section>
+
+        <!-- Group Section -->
+        <section class="group-section">
+
+            <h2>Add To Group</h2>
+
+            <h3>
+                Drink Count:
+                <span id="drinkCount">0</span>
+            </h3>
+
+            <div id="groupContainer">
+                <p>No drinks added yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Details Modal -->
+    <div id="detailsModal" class="modal">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-btn">
+                &times;
+            </button>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
